@@ -1,11 +1,11 @@
 // ==UserScript==
 // @name         Guild Boss Attendance Assistant
 // @namespace    https://lyrania.co.uk
-// @version      1.4.3
+// @version      1.4.4
 // @description  try to take over the world!
 // @author       KeskeDutchie
-// @match        *lyrania.co.uk/game.php
-// @match        *dev.lyrania.co.uk/game.php
+// @match        *lyrania.co.uk/app/game
+// @match        *dev.lyrania.co.uk/app/game
 // @icon         https://www.google.com/s2/favicons?sz=64&domain=lyrania.co.uk
 // @updateUrl    https://raw.githubusercontent.com/KeskeDutchie/tampermonkey-scripts/main/Guild%20Boss%20Attendance%20Assistant/main.user.js
 // @downloadUrl  https://raw.githubusercontent.com/KeskeDutchie/tampermonkey-scripts/main/Guild%20Boss%20Attendance%20Assistant/main.user.js
