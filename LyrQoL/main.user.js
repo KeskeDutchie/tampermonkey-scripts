@@ -1,10 +1,10 @@
 // ==UserScript==
 // @name         Lyr QoL
 // @namespace    https://lyrania.co.uk
-// @version      0.3.6
+// @version      0.3.7
 // @description  Something Something hi Midith
 // @author       KeskeDutchie
-// @match        *lyrania.co.uk/game.php
+// @match        *lyrania.co.uk/app/game
 // @icon         https://www.google.com/s2/favicons?sz=64&domain=lyrania.co.uk
 // @downloadURL  https://github.com/KeskeDutchie/tampermonkey-scripts/raw/main/LyrQoL/main.user.js
 // @updateURL    https://github.com/KeskeDutchie/tampermonkey-scripts/raw/main/LyrQoL/main.user.js
