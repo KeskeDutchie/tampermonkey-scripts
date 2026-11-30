@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Guild Boss Attendance Assistant
 // @namespace    https://lyrania.co.uk
-// @version      1.4.4
+// @version      1.4.5
 // @description  try to take over the world!
 // @author       KeskeDutchie
 // @match        *lyrania.co.uk/app/game
@@ -34,7 +34,7 @@ var count = 0;
 			const message = mutation.addedNodes[0].getElementsByClassName("guildchatcolor")[0];
 			if (message?.lastChild?.lastChild?.textContent?.includes("rolled")) {
 				addUser(
-					message.querySelectorAll('.chatname')[1].innerText.replace("Mod ", "").replace("Admin ", "").replace("Community ", "").replace("Owner ", "")
+					message.querySelectorAll('.chatname')[1].innerText.replace("Mod ", "").replace("Admin ", "").replace("Community ", "").replace("Owner ", "").trim()
 				);
 			}
 		});
